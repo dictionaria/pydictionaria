@@ -120,7 +120,7 @@ The `example_custom_order` property contains a list of CLDF column names
 specifying the order, in which custom columns for an example are displayed in
 the Dictionaria web app.  By default, custom columns are sorted alphabetically.
 
-Example:  Order the `Comment` column before the `Grammar_Note`.
+Example:  Order the `Grammar_Note` column before `Comment`.
 
     "example_custom_order": ["Grammar_Note", "Comment"]
 
