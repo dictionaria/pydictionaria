@@ -5,12 +5,7 @@ from collections import OrderedDict
 import requests
 from clldutils import jsonlib
 from clldutils.path import Path
-from requests.packages.urllib3.exceptions import (
-    InsecurePlatformWarning, SNIMissingWarning,
-)
 
-requests.packages.urllib3.disable_warnings(InsecurePlatformWarning)
-requests.packages.urllib3.disable_warnings(SNIMissingWarning)
 
 
 ID_SEP_PATTERN = re.compile(r',|;')
