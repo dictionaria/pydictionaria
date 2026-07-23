@@ -1,12 +1,13 @@
-from collections import ChainMap, defaultdict
 import copy
-from functools import partial
-from itertools import chain
 import logging
 import os.path
 import re
 import sys
+from collections import OrderedDict, ChainMap, defaultdict
+from functools import partial
+from itertools import chain
 
+import rfc3986
 from clldutils import sfm
 
 from pydictionaria import flextext
@@ -20,8 +21,6 @@ from pydictionaria.sfm_lib import (
     EXAMPLE_MARKER_MAP,
 )
 from pydictionaria.util import split_ids
-import rfc3986
-
 
 DEFAULT_ENTRY_SEP = r'\lx '
 DEFAULT_ENTRY_ID = 'lx'

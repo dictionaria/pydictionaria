@@ -3,10 +3,8 @@ Create CLDF release version of a submission in its own repository
 """
 
 from bs4 import BeautifulSoup
-
-from clldutils import jsonlib
 from cldfbench.cli_util import with_dataset, add_dataset_spec
-
+from clldutils import jsonlib
 
 LICENSE = "CC-BY-4.0"
 

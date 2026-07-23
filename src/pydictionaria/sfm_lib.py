@@ -1,18 +1,18 @@
-from collections import defaultdict
-import re
 import copy
+import re
 import unicodedata
+from collections import defaultdict, OrderedDict
+
+from clldutils.misc import slug
+from clldutils.path import md5, Path
+from clldutils.sfm import Entry as BaseEntry
+from clldutils.sfm import FIELD_SPLITTER_PATTERN, SFM
+from clldutils.text import split_text
+from transliterate import translit
 from unidecode import unidecode_expect_ascii
 
-from transliterate import translit
-from clldutils.sfm import FIELD_SPLITTER_PATTERN, SFM
-from clldutils.sfm import Entry as BaseEntry
-from clldutils.path import md5, Path
-from clldutils.misc import slug
-from clldutils.text import split_text
-
-from pydictionaria.util import split_ids
 from pydictionaria.example import Example, concat_multilines
+from pydictionaria.util import split_ids
 
 
 def split(s):
