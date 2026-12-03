@@ -17,7 +17,7 @@ README_TEMPLATE = """\
 This repository contains the data underlying the published version of the dictionary
 at [Dictionaria]({{url}}) as [CLDF](https://cldf.clld.org)
 [Dictionary](cldf)
-[![CLDF validation]({0}/{{id}}/workflows/CLDF-validation/badge.svg)]({0}/{{id}}/actions?query=workflow%%3ACLDF-validation)
+[![CLDF validation]({0}/{{id}}/workflows/CLDF-validation/badge.svg)]({0}/{{id}}/actions?query=workflow%3ACLDF-validation)
 
 Releases of this repository are archived with and accessible through
 [ZENODO](https://zenodo.org/communities/dictionaria) and the latest release

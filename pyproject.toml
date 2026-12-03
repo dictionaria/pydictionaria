@@ -1,19 +1,25 @@
+[build-system]
+requires = ["setuptools>=80.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "pydictionaria"
 version = "2.3.3.dev0"
-requires-python = ">= 3.8"
+requires-python = ">= 3.11"
 dependencies = [
     "csvw>=1.5.4",
     "BeautifulSoup4",
     "clldutils>=3.5.1",
     # for MediaTable support
     "pycldf>=1.20",
-    "pycdstar>=1.0.1",
-    "cdstarcat>=1.0.0",
     "transliterate>=1.7.6",
     "pyconcepticon>=1.1.1",
     "cldfbench",
+    "rfc3986",
+    "unidecode",
 ]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 authors = [
     { name="Robert Forkel", email="robert_forkel@eva.mpg.de" },
     { name="Johannes Englisch", email="johannes_englisch@eva.mpg.de" },
@@ -23,14 +29,11 @@ readme = "README.md"
 keywords = ["data", "linguistics"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
-    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.15",
 ]
 
 [project.urls]
@@ -38,7 +41,11 @@ Repository = "https://github.com/dictionaria/pydictionaria"
 Issues = "https://github.com/dictionaria/pydictionaria/issues"
 
 [project.optional-dependencies]
-dev = [ "flake8" ]
+dev = [
+    "ruff",
+    "twine",
+    "build",
+]
 test = [
     "tox",
     "pluggy>=0.12",
@@ -63,6 +70,22 @@ include-package-data = true
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.ruff]
+line-length = 100
+exclude = [".tox"]
+
+[tool.ruff.lint]
+select = ["UP", "N", "C90", "PL", "E", "F"]
+ignore = [
+    "PLW2901",
+    "PLR0912",
+    "PLR0913",
+    "PLR0915",
+    "PLR0917",
+    "PLR2004",
+    "C901",
+]
+
 [tool.pytest.ini_options]
 filterwarnings = ["ignore::UserWarning"]
 addopts = ["--cov=pydictionaria", "--cov-report", "term-missing"]
@@ -73,3 +96,12 @@ source = ["pydictionaria", "tests"]
 [tool.coverage.report]
 show_missing = true
 skip_covered = true
+
+[tool.tox]
+requires = ["tox>=4.19"]
+env_list = ["py311", "py312", "py313", "py314", "py315"]
+skip_missing_interpreters = true
+
+[tool.tox.env_run_base]
+extras = ["test"]
+commands = [["pytest", { replace = "posargs", default = [], extend = true }]]

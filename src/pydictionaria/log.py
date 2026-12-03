@@ -9,7 +9,7 @@ def colored(msg, *_args, **_kw):
 
 
 def get_logger():
-    global _logger
+    global _logger  # noqa: PLW0603
     if _logger is None:
         _logger = logging.getLogger('pydictionaria')
     return _logger

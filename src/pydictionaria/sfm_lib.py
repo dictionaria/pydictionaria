@@ -1,7 +1,7 @@
 import copy
 import re
 import unicodedata
-from collections import defaultdict, OrderedDict
+from collections import defaultdict
 
 from clldutils.misc import slug
 from clldutils.path import md5, Path

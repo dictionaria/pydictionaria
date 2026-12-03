@@ -3,7 +3,7 @@ import logging
 import os.path
 import re
 import sys
-from collections import OrderedDict, ChainMap, defaultdict
+from collections import ChainMap, defaultdict
 from functools import partial
 from itertools import chain
 

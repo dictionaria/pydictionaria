@@ -1,4 +1,4 @@
-from collections import defaultdict, OrderedDict
+from collections import defaultdict
 
 import xml.etree.ElementTree as ET
 
@@ -53,7 +53,7 @@ def _extract_text_id(node, vernacular):
 
 def separate_examples(document, log=None):
     """Iterate over examples contained in flextext XML document."""
-    if not document.find('interlinear-text'):
+    if document.find('interlinear-text') is None:
         if log:
             log.warn('XML data does not contain any interlinear texts.')
         return
@@ -79,7 +79,7 @@ def separate_examples(document, log=None):
             continue
 
         paragraphs = text.find('paragraphs')
-        if not paragraphs:
+        if paragraphs is None:
             if log:
                 log.warn("No paragraphs in interlinear text '{}'".format(
                     text.attrib.get('guid', '???')))
@@ -87,7 +87,7 @@ def separate_examples(document, log=None):
 
         for paragraph in paragraphs.iter('paragraph'):
             phrases = paragraph.find('phrases')
-            if not phrases:
+            if phrases is None:
                 if log:
                     log.warn("No phrases in paragraph '{}'".format(
                         paragraph.attrib.get('guid', '???')))
@@ -148,7 +148,7 @@ class ItemIndex:
 def _find_morphemes(phrase):
     for word in phrase.find('words').iter('word'):
         morphemes = word.find('morphemes')
-        if morphemes:
+        if morphemes is not None:
             yield from morphemes.iter('morph')
         else:
             yield word
@@ -185,7 +185,7 @@ def _parse_morph(morph):
 
 def extract_gloss(phrase, log=None):
     """Extract IGT from example."""
-    if not phrase.find('words'):
+    if not len(phrase.find('words')):
         if log:
             log.warn("No words in phrase '{}'".format(phrase.attrib.get('guid', '???')))
         return {}
