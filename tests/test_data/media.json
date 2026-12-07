@@ -1,0 +1,2212 @@
+{
+    "25fea1ddf6feee215b0a722d9fb9f439": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-A223-EF82-067A-0/eya.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40116,
+        "type": "image",
+        "fname": "eya.png",
+        "derived": {
+            "b7368a33d38fc27ff549bc62a44628c2": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-A223-EF82-067A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "b599a97bc77df4f700a55f9f4a409398": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-A223-EF82-067A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0f0ee5fefa8ae44fc9bb5387116597d2": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-3D01-8681-D0F9-0/tooth.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 37260,
+        "type": "image",
+        "fname": "tooth.png",
+        "derived": {
+            "38172a05e7e657c67377958635c1f718": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3D01-8681-D0F9-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "bb940a5ce7108a0972713fd370d2e794": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3D01-8681-D0F9-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "da24a9268c0c2975d0206c240b687852": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-EF6F-6913-FDAF-0/kopra_oven.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 98353,
+        "type": "image",
+        "fname": "kopra_oven.png",
+        "derived": {
+            "47e343c991f500535d25913ed107f9f9": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EF6F-6913-FDAF-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "dab0d08e4a0120867b78d89470af1c8b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EF6F-6913-FDAF-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "7b50692b1af9e5073c6888e4bda61d8c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-3EF5-69C0-2A26-0/bao.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 42375,
+        "type": "image",
+        "fname": "bao.png",
+        "derived": {
+            "d6aad6b003b17157b88bd4e916b5410c": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3EF5-69C0-2A26-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "3a46e5df19f74698d7897d76568e4bd3": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3EF5-69C0-2A26-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "cc4d3b64995ef991865fd68ad6f429e0": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-1BD0-1F34-7B83-0/wedrame.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 251874,
+        "type": "image",
+        "fname": "wedrame.png",
+        "derived": {
+            "895862fe3bec5c7da9ab0bccde1c7c57": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1BD0-1F34-7B83-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "9db14aeea6e795c5af40ff3c5aa2d125": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1BD0-1F34-7B83-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a4246a7e9ca6cbb1967229a75cc683b6": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-97D2-E4E6-D4F4-0/lii.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 33269,
+        "type": "image",
+        "fname": "lii.png",
+        "derived": {
+            "b2b8b10df3854cc7c563fc50f794db2e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-97D2-E4E6-D4F4-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "2a656c0db467bcabf1c2df827337f400": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-97D2-E4E6-D4F4-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "46d7d8f7871d311d05662abba401261c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-8A9E-1068-504A-0/eye.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 11938,
+        "type": "image",
+        "fname": "eye.png",
+        "derived": {
+            "26f5f80ec5f934a2f233fdb51a408e00": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8A9E-1068-504A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "7c2baca23ff61d31794b9b01ff0ffe72": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8A9E-1068-504A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a8ad7d6ed119bd037af68499994ca9dd": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7F5E-2457-B8F2-0/borwemedaa.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 79745,
+        "type": "image",
+        "fname": "borwemedaa.png",
+        "derived": {
+            "88f21182cd76648875cb6854ea74a18b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7F5E-2457-B8F2-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "2ee0ee9061fdce5825fbf2a2c20ff793": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7F5E-2457-B8F2-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "42c12af3d578a515af379b84848aef3e": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-2AF5-B031-05CE-0/leweka.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 633537,
+        "type": "image",
+        "fname": "leweka.png",
+        "derived": {
+            "616729800b2a4306bb6970849cc7ffd4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2AF5-B031-05CE-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "2d2bb458c1dff367574013bf5ba7f538": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2AF5-B031-05CE-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "3214cc65eeacef7e06ee2611a0aaf07f": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7D3F-BF97-C80C-0/betivyo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 246342,
+        "type": "image",
+        "fname": "betivyo.png",
+        "derived": {
+            "e6ddcc05f202f67600218b9bf8db1762": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7D3F-BF97-C80C-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "4cb12c398a8a0b116d1fa3ab8e76c746": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7D3F-BF97-C80C-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "ceafc423a92cf9bb208a6bf2b74b09f8": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-FF72-61EE-2D78-0/levyo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 646927,
+        "type": "image",
+        "fname": "levyo.png",
+        "derived": {
+            "4d0f543b47afff16250e38419a903a38": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FF72-61EE-2D78-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "c504f83c27dc5647459fd7baab865c4a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FF72-61EE-2D78-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "fbaeaaac6072c98790a69da0c0b71197": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-AFBA-693B-16C6-0/alisvyar.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 100575,
+        "type": "image",
+        "fname": "alisvyar.png",
+        "derived": {
+            "5bca4ef76d011addb5bfbc764489b596": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AFBA-693B-16C6-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "556c3fa03826e735f283a09b29e45326": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AFBA-693B-16C6-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "3f3d3d5f0abaabdcda62fb5bde12aec8": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-E975-3F62-BE3F-0/lewotop.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 507432,
+        "type": "image",
+        "fname": "lewotop.png",
+        "derived": {
+            "fb3d97e64602be3b99048181d391a1bf": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E975-3F62-BE3F-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d481cbe21ba90e5a44adc4eb9de7de83": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E975-3F62-BE3F-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "3d379d9ff637840aadaa25115bc7a029": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-B163-D847-0FB3-0/vyar.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 31109,
+        "type": "image",
+        "fname": "vyar.png",
+        "derived": {
+            "0e3108000ee69a9060799d58eaaad627": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B163-D847-0FB3-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "9ffddfc7ae3242a40d3ea546d5cb6545": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B163-D847-0FB3-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "93a36962ea30830272484295557e7a68": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-9F5B-4E85-D013-0/vislee.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 91065,
+        "type": "image",
+        "fname": "vislee.png",
+        "derived": {
+            "b0f26366ca222b8a1eb4ede35003e646": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9F5B-4E85-D013-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "0b7bf50a098610fdb25178169418c311": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9F5B-4E85-D013-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "ae0fdb3070f929203ca721337ead6f53": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-434B-9082-367F-0/ave.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40152,
+        "type": "image",
+        "fname": "ave.png",
+        "derived": {
+            "a00323bace69093ed71e0f7f1595364e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-434B-9082-367F-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "1af608c9f5392d93d3dcb248c0f49caa": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-434B-9082-367F-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "eb00542e2bb77ee9ff0fb4b5a842e90b": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-F6D4-D3A4-FBD5-0/mesyu.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 188897,
+        "type": "image",
+        "fname": "mesyu.png",
+        "derived": {
+            "16de6f0961bb83741abd01d1cd94b5e1": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F6D4-D3A4-FBD5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "965a991d11cd038343d177bec3917b19": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F6D4-D3A4-FBD5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "395117c43958b8b9cc18126adc02661d": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-E6E2-0393-F87F-0/ulilir.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 188760,
+        "type": "image",
+        "fname": "ulilir.png",
+        "derived": {
+            "2a64917f927bafd3df3c4a0bb8e26831": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E6E2-0393-F87F-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "fca649e02af71c9afc86ee3cee5bb588": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E6E2-0393-F87F-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "600de5513eb2e269587d72d7a35530da": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-29BB-1332-86AD-0/liliwi.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 116273,
+        "type": "image",
+        "fname": "liliwi.png",
+        "derived": {
+            "a39a9e53260280da41bbd05cb8abfc71": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-29BB-1332-86AD-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "2596d23c9e64c996e2393c85ecff95ea": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-29BB-1332-86AD-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "48f782e1551283242e28d5a1c1fa7e08": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-C75D-CD8D-E530-0/vine.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 266913,
+        "type": "image",
+        "fname": "vine.png",
+        "derived": {
+            "54a5dda0879d9dd7a015b280ae520a1d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C75D-CD8D-E530-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ee1833d0650033129b2a234c556614e6": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C75D-CD8D-E530-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "791ce50e42e9d24f7452660692e6fc53": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-749F-31EF-DF17-0/cave.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 205477,
+        "type": "image",
+        "fname": "cave.png",
+        "derived": {
+            "a7608addee15a9b44d838250e871c54d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-749F-31EF-DF17-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "b6dbfd3d87398ec126985af5f4d518d3": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-749F-31EF-DF17-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "d6842018463563eabccbed9bb21f83e1": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-68C0-F984-4B25-0/tamtam.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 32466,
+        "type": "image",
+        "fname": "tamtam.png",
+        "derived": {
+            "c4917197896dece7801efa2315aab737": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-68C0-F984-4B25-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "86409f1325eb5e84f88c43bb6a79e891": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-68C0-F984-4B25-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "7fcd8bcebaa8914ae078c5252303f1ca": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-67FA-3557-1640-0/letako.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 1213113,
+        "type": "image",
+        "fname": "letako.png",
+        "derived": {
+            "cc34b65e5f0c45e4df6426cb4d2699ba": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-67FA-3557-1640-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "7a28e77ec3954f76b17995d8c3af947b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-67FA-3557-1640-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "f87716f567a5838b29decb36c460416b": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-2E55-61C5-9C50-0/misyu.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 37663,
+        "type": "image",
+        "fname": "misyu.png",
+        "derived": {
+            "ef6cc8d1291362efab4819b8e472255c": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2E55-61C5-9C50-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d231b35af644917c0a23d5d235a608b6": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2E55-61C5-9C50-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "2ca9ec7e64a0d68172c1cb1ebb599a8c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-CF54-2842-F613-0/lewedrame.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 266136,
+        "type": "image",
+        "fname": "lewedrame.png",
+        "derived": {
+            "fa628ad5bf8eb3f35e943875b957043f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CF54-2842-F613-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d90373abec42483eb679faed3f571a0a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CF54-2842-F613-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a026ce090670566d8a9809916e25e5ad": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-CE25-2BB4-3A3A-0/op.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 147366,
+        "type": "image",
+        "fname": "op.png",
+        "derived": {
+            "7419611434ec5c8c71060747df0123bb": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CE25-2BB4-3A3A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "f14f83111ad2543ce0a713bdd5c41566": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CE25-2BB4-3A3A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "2750e93105ee2fd8b113d22907d31e5f": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-3AC6-8D76-000D-0/webir.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 115629,
+        "type": "image",
+        "fname": "webir.png",
+        "derived": {
+            "16285e284ea3824420714b4b089a7195": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3AC6-8D76-000D-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "aee2e629e3a513cfb8b34f9243502044": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-3AC6-8D76-000D-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "f97e00714e15abecab0e17ac0c4514ec": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-69C9-E10F-F23A-0/coconut.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 75556,
+        "type": "image",
+        "fname": "coconut.png",
+        "derived": {
+            "864bc8cd3dc9656e74cc4d370b3c3ebe": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-69C9-E10F-F23A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "641bb585fbcabed3881e9779f9a4371e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-69C9-E10F-F23A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "487682a90958c5ebf47356fcba8cc0f9": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-319B-6363-86C7-0/myaop.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 177512,
+        "type": "image",
+        "fname": "myaop.png",
+        "derived": {
+            "1e7be3ea0b3d6e2ee1a9cadcc4c1d0e5": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-319B-6363-86C7-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "5b501ce8923ce72e0b2fba6cd67e0d05": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-319B-6363-86C7-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "aa7b15142043698fa6f9606c9aa645b0": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-E4A7-19F7-4EEB-0/byaa.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 42554,
+        "type": "image",
+        "fname": "byaa.png",
+        "derived": {
+            "0c339df73af14db3a3bbaf11d1daf343": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E4A7-19F7-4EEB-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "0c77dbd3fdbeb562f1b8d66653b76e5f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E4A7-19F7-4EEB-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "11e1b646d07b5f63d09efe78593ac648": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-90FC-44E2-88AD-0/bwetivyor.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 122936,
+        "type": "image",
+        "fname": "bwetivyor.png",
+        "derived": {
+            "5ed31939c9231e625957b8f1642f7dcd": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-90FC-44E2-88AD-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "3b8728dee81fbaad1d812efef0c05f7d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-90FC-44E2-88AD-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "03b4f6cc1a12fc6b82a24e5cff67ed90": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-122F-26B6-B51F-0/nip.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 27813,
+        "type": "image",
+        "fname": "nip.png",
+        "derived": {
+            "b2bfee6f4252974884d46fa9573f4212": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-122F-26B6-B51F-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "4093907315142023410a10ebdb9ae321": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-122F-26B6-B51F-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "8cbb23d88770e344cacc5aa99fc505c5": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-77EF-CD2F-B3A7-0/biyep.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 144819,
+        "type": "image",
+        "fname": "biyep.png",
+        "derived": {
+            "ddd3917a4098f10ba670cfecf2a072ba": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-77EF-CD2F-B3A7-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "dcb0014be6dfae4806f7144ac3ee37ad": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-77EF-CD2F-B3A7-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0abf981322f8b47bc1f7269adae30acd": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-8CD1-6BFB-D8B6-0/gaa.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 31384,
+        "type": "image",
+        "fname": "gaa.png",
+        "derived": {
+            "63865d80a45137a0b33ae47d4a9f9a84": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8CD1-6BFB-D8B6-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "b1dc40f14c7e0730ae3347a8f7237dfb": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8CD1-6BFB-D8B6-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "132f4fb13cdd1cc1e1d49551cacc9137": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-1DC5-21CD-C13D-0/korosol.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 88003,
+        "type": "image",
+        "fname": "korosol.png",
+        "derived": {
+            "582ab39f153c719ec67415800df5dddc": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1DC5-21CD-C13D-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "5310abf82f73b2fa60cc9a9cd536ada8": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1DC5-21CD-C13D-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "9de66c8bbadf5e56c167f881289f2e98": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7EAF-0209-E9F8-0/bamken2.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 404919,
+        "type": "image",
+        "fname": "bamken2.png",
+        "derived": {
+            "4e063f927f5d6aaff6d8a83116fb55b1": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7EAF-0209-E9F8-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "f777f9c86ff2ec9cbce10da930add1dd": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7EAF-0209-E9F8-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "d7806d4561d903eca02d3ddb36ae56a9": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-9CD0-C1A0-A3D9-0/bamken.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 391679,
+        "type": "image",
+        "fname": "bamken.png",
+        "derived": {
+            "3b45e7bea9e136409687e2a6f4bf99db": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9CD0-C1A0-A3D9-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "9302a474c2f189e86ac2d571bf164e44": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9CD0-C1A0-A3D9-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "68b0bf1b1f13b3fa74e1841d0534575c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-470C-691E-1293-0/bwilya.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 31403,
+        "type": "image",
+        "fname": "bwilya.png",
+        "derived": {
+            "cc647c601f02e47ae17038ef7b6da85e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-470C-691E-1293-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "c38a8e5b91390c241b4f23d9b87bf0f4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-470C-691E-1293-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a32f80bd9943da0a522765b28a13ba6e": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-89D5-3824-8EA5-0/livis.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 187533,
+        "type": "image",
+        "fname": "livis.png",
+        "derived": {
+            "725a4d826a2677cc87d807d101247965": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-89D5-3824-8EA5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "30198fabae16bb67e0248c5698748023": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-89D5-3824-8EA5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0495987f94b2b506b8f5e2ad04d91a50": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-0458-D289-8D15-0/maa.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 50590,
+        "type": "image",
+        "fname": "maa.png",
+        "derived": {
+            "af34d1a8afbe5f81f6b91c1d31297264": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0458-D289-8D15-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ae1d27e488e69322f5d335bf2089b84e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0458-D289-8D15-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0a6c136ee4832036028ad919864c3352": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-AB88-1EF6-7AC6-0/uni.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 67280,
+        "type": "image",
+        "fname": "uni.png",
+        "derived": {
+            "4535f2ab61fe0081cf6eb6a775756bc7": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AB88-1EF6-7AC6-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "dc16969dbce3852425b772fd5fc61689": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AB88-1EF6-7AC6-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "cab582446a7ea928026d186fe8f46da2": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-8B9F-9145-DCB2-0/yebii.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 158410,
+        "type": "image",
+        "fname": "yebii.png",
+        "derived": {
+            "c4f7d61f2689dc4aaf3efa83d27a2031": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8B9F-9145-DCB2-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "4fbda60c5ceb6fd9d5a20223b7079f7a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8B9F-9145-DCB2-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "ba48acaca3780258e4883c4d56d07290": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-F928-64D4-1383-0/boko.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 108235,
+        "type": "image",
+        "fname": "boko.png",
+        "derived": {
+            "a43609920c430d250332eb14f7b362d4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F928-64D4-1383-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "4c57c7e5a4dc36e618b31d85150c5f57": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F928-64D4-1383-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "698f7d3d9c0363183a60604ffa14a6d1": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-4639-B3A4-F346-0/bimesyu.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 21571,
+        "type": "image",
+        "fname": "bimesyu.png",
+        "derived": {
+            "08d1c69724d448185deb71b9cb14056e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-4639-B3A4-F346-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d32e033681427109ad4dbbdfc3c3ed60": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-4639-B3A4-F346-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "f88ba2dc0c8343f6ec5503688a035acc": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-C981-A46C-2D90-0/skraskokonat.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 57696,
+        "type": "image",
+        "fname": "skraskokonat.png",
+        "derived": {
+            "5cd69c96be42010f6f0a1c82f9288929": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C981-A46C-2D90-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "c5edf6ca3444b896114578124d7d45ab": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C981-A46C-2D90-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a3a43a2fd780066e9e00058b9ce4a776": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-57A4-9365-9DCD-0/letuwu.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 330303,
+        "type": "image",
+        "fname": "letuwu.png",
+        "derived": {
+            "851646eb525667691b37177315aaa928": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-57A4-9365-9DCD-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "da58261b806c2b095d2dfa942dc2357e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-57A4-9365-9DCD-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "dd8f8887ce1b0c665f12e04351b9fbcc": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-CA63-66F8-66C1-0/awoka.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 94499,
+        "type": "image",
+        "fname": "awoka.png",
+        "derived": {
+            "6345a11f467fab57cb96bdae9f060cf1": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CA63-66F8-66C1-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ae088bf87a72cd6cf2d07c8c7de7bfdd": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-CA63-66F8-66C1-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "9b191c740bdfbb41e20529d24956d61b": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-2742-D645-557D-0/brongis.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 71324,
+        "type": "image",
+        "fname": "brongis.png",
+        "derived": {
+            "67e2637820ebb4e9f5b738f3357ec485": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2742-D645-557D-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "205e475bfb572a932c699818b222a4d4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2742-D645-557D-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "3dd494e746cf524e27bf18ecd1c18611": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-FBAE-41B8-635B-0/wikye.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 71938,
+        "type": "image",
+        "fname": "wikye.png",
+        "derived": {
+            "e75628b83f96ceba078d65dd4d699c18": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FBAE-41B8-635B-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "362526d4de4dfe1f0a06f2adef09d88e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FBAE-41B8-635B-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "ee67956c7c2b8efe2f3349ed36537fc1": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-C009-EEBB-FA72-0/bwii.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40651,
+        "type": "image",
+        "fname": "bwii.png",
+        "derived": {
+            "81f27020e006e8792b12384b2565e83b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C009-EEBB-FA72-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "fad108ec788b3bd946349693b5c7f1a9": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C009-EEBB-FA72-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "2ebbce5ba398a8b516215a0cabdc7463": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-D58E-A0CB-3A46-0/kuskus.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 45523,
+        "type": "image",
+        "fname": "kuskus.png",
+        "derived": {
+            "b61fb7d71c15647586c0b13d56c77dfe": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-D58E-A0CB-3A46-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "178353d8dea6b965ef7ebc097a4d86b4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-D58E-A0CB-3A46-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "36c52d8b0ee9eaf8c1348b875bb19ebd": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-06FE-EE2D-9747-0/bankyen.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 30600,
+        "type": "image",
+        "fname": "bankyen.png",
+        "derived": {
+            "ebd294cd4ff8f1a6958ed26b9f004985": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-06FE-EE2D-9747-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "c345d84511c6e377ef96fa9536a0f24f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-06FE-EE2D-9747-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "935b239195852d215cb4c8a18ed8d04c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-F70E-4418-ABC1-0/kuli.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 24019,
+        "type": "image",
+        "fname": "kuli.png",
+        "derived": {
+            "861b8fc219858ee3f2cc779c66e01c24": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F70E-4418-ABC1-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "e6e9f4c297a1732d064ff291063c379f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-F70E-4418-ABC1-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "34862fdc3bd3910f46beaaab8a58b92d": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7B84-1175-5CD5-0/sinikoko.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 102145,
+        "type": "image",
+        "fname": "sinikoko.png",
+        "derived": {
+            "99889be98e49e56c84918b385514ceeb": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7B84-1175-5CD5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "e435d623eda87e4065ecc3815b662dad": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7B84-1175-5CD5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "bff3a949401bf3c53038db49f9b12fe4": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-956D-3698-FA05-0/gee.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40717,
+        "type": "image",
+        "fname": "gee.png",
+        "derived": {
+            "f4cedaeb8492aa6dce5725b81b0e207e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-956D-3698-FA05-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "5ed1021f5d49c38d777a280516a20e09": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-956D-3698-FA05-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "162efdc633afdde54a82d1265153eabe": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-24EE-E277-4066-0/sivi.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 98163,
+        "type": "image",
+        "fname": "sivi.png",
+        "derived": {
+            "5ac8ad65ec3b3f01f54c11a9dd0c5865": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-24EE-E277-4066-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "4e9f312fd1cb7bb4acc39d3455c2a624": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-24EE-E277-4066-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "7d8e6787b217c928b0324418e7c82632": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-EAA1-499C-BE93-0/ekyen.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 43840,
+        "type": "image",
+        "fname": "ekyen.png",
+        "derived": {
+            "00c9827c0a27be2151c6ade605ff8b0e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EAA1-499C-BE93-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "75c517b0a66e909dbe13ea1bd22c9679": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EAA1-499C-BE93-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "312d29c5303d5457851076460d42dea0": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-18AF-EFEE-71B0-0/sukuru.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 89177,
+        "type": "image",
+        "fname": "sukuru.png",
+        "derived": {
+            "7c66e86c4009318d9e0a5b400be23a21": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-18AF-EFEE-71B0-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "fab18c891cc690d6adad0f756ba4257d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-18AF-EFEE-71B0-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "efcfb744e264faf88213bcff9839ad67": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-671B-00E9-800B-0/lewep.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 193675,
+        "type": "image",
+        "fname": "lewep.png",
+        "derived": {
+            "eabc4a7312fcf4d955181587fca0172d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-671B-00E9-800B-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "8d88aa1fbc465ee84f73f3d676d74da1": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-671B-00E9-800B-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "d0abe3726fa73da512c0b7ee9fbb8d3f": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-1C75-2607-3DFE-0/ebyate.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 52545,
+        "type": "image",
+        "fname": "ebyate.png",
+        "derived": {
+            "4bf2d52048a5d668625a5f7f9516ce6f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1C75-2607-3DFE-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ec47af12aedcb32dd4b985762cb46567": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-1C75-2607-3DFE-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "ee831c290f76c3ad2b908bce270cda29": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-926F-F608-1C4A-0/lebeku.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 225481,
+        "type": "image",
+        "fname": "lebeku.png",
+        "derived": {
+            "add302045d2543bfde590a392d97710a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-926F-F608-1C4A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "60f7e3392bb4d20931fe44c544ac8da3": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-926F-F608-1C4A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a864a7d57d00da4defee9c0bd8cc2c2c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-B6AA-CB26-91E9-0/tamat.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 124703,
+        "type": "image",
+        "fname": "tamat.png",
+        "derived": {
+            "2075eb620c7ff2cf8d11806dd117173f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B6AA-CB26-91E9-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "a7720824a4f62eb554f4fa271773693c": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B6AA-CB26-91E9-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0dcc95f3184c153de0e140f1c39ef40e": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-0481-C976-3434-0/manyok.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 220441,
+        "type": "image",
+        "fname": "manyok.png",
+        "derived": {
+            "abac3cbdb5303d892b9fef3b36f7b53e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0481-C976-3434-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "cdee176640f0c94374dd166f45f5894f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0481-C976-3434-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "b7e3f9c407cbdc5911ae2abfd86055b1": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-BCED-85CF-E6ED-0/lewewo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 452271,
+        "type": "image",
+        "fname": "lewewo.png",
+        "derived": {
+            "45a115625e54da4e9f48aa80787e6f5d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-BCED-85CF-E6ED-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "a6c4b8e01fab9c5d4df513c232e463ad": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-BCED-85CF-E6ED-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "76e86913f1a607abb357073573f4c6fa": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-6DB0-3A3F-470C-0/goyor.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 7890,
+        "type": "image",
+        "fname": "goyor.png",
+        "derived": {
+            "0ba2251dc973d248601e9b70d583c8a9": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-6DB0-3A3F-470C-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ce9f3e4cdc29af7b51ad9c8cb5bbfd91": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-6DB0-3A3F-470C-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "f3aea64e46743343b5d5a682ac331554": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-AA85-3C3E-D5CD-0/mango.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 88208,
+        "type": "image",
+        "fname": "mango.png",
+        "derived": {
+            "ad1cbc3c9cfd11e80fc15bd6f71d313c": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AA85-3C3E-D5CD-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "9e9ef93330d76c0439f6e822cbe5287a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AA85-3C3E-D5CD-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "2e581b20c84471798b30c2e6085b21e5": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-DB65-11B6-45B5-0/apyalo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 148037,
+        "type": "image",
+        "fname": "apyalo.png",
+        "derived": {
+            "08552201d1d6219b6ddea6daf7a00264": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-DB65-11B6-45B5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "ad8fb362d3d89ad1bfe101bdec81db97": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-DB65-11B6-45B5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "d746f2b970e260c13a6fb0c94eecaa11": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-C8F9-40E6-4D71-0/caterpillar.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 17635,
+        "type": "image",
+        "fname": "caterpillar.png",
+        "derived": {
+            "adcd57bd03a7c988c0d3287358b68fe4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C8F9-40E6-4D71-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "fe11457cd0fdd6962158bc3dc21fda85": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-C8F9-40E6-4D71-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "288ec25680c7d09d3c78268c23452461": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-9EC2-5ED8-B481-0/loo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 477209,
+        "type": "image",
+        "fname": "loo.png",
+        "derived": {
+            "e00ce819f4e5c277f00afb9fdfb45f45": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9EC2-5ED8-B481-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "bfda562c6227607359ee49b2c79b99f7": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9EC2-5ED8-B481-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "e5670f5b25f2667496dcd859f86c5f48": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-63D0-9E91-3110-0/apyang.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 141492,
+        "type": "image",
+        "fname": "apyang.png",
+        "derived": {
+            "3763ac682a7e23ceb843b18f9e8467cb": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-63D0-9E91-3110-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "902d2d9f843875f09378a79c38e65fa4": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-63D0-9E91-3110-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "44fe9f2657b9df99a88b0b2dfe659b26": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7002-AF6E-42C5-0/byata.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 52743,
+        "type": "image",
+        "fname": "byata.png",
+        "derived": {
+            "f05eab351446b8335518c2531cf8927b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7002-AF6E-42C5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "3baf4375de68fd5199da8b454dc9d7ca": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7002-AF6E-42C5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "0bb810b121a1e7b30e9171583d0f891f": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-533B-7ACE-A224-0/eteta.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40882,
+        "type": "image",
+        "fname": "eteta.png",
+        "derived": {
+            "916ac65bf66a0000df53407733a97a50": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-533B-7ACE-A224-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "3e9e7aa48bce59246b8f3093d0d88d5d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-533B-7ACE-A224-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a8bcddfc3fcacf1c73ceeb5e20b37693": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-EF7C-DBDD-49B0-0/em.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 208104,
+        "type": "image",
+        "fname": "em.png",
+        "derived": {
+            "ca7eb0bc2dbbe352955731ad5102540d": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EF7C-DBDD-49B0-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "30fdfe8152174dd312032896ae8f19f5": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-EF7C-DBDD-49B0-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "471ca5d3c8562429fd785532136ee903": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-47BA-3CB5-5C5C-0/etewes.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 25574,
+        "type": "image",
+        "fname": "etewes.png",
+        "derived": {
+            "3e31562750357cad8f312f35c7935c9e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-47BA-3CB5-5C5C-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "c0a0c70692ee321700fa016153527504": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-47BA-3CB5-5C5C-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "13c19c37eb5c987918f07f22a5cca8f7": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-0C3E-C454-E338-0/barar.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 67978,
+        "type": "image",
+        "fname": "barar.png",
+        "derived": {
+            "e4fd0ca0ed080cf5639bc60daeaaf2ef": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0C3E-C454-E338-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "021134f6d07ac8940260f6bbe9ad771a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0C3E-C454-E338-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "3c9c7be0e04081fe45961ddaf9672515": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-B21B-163B-03CF-0/twins.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 12612,
+        "type": "image",
+        "fname": "twins.png",
+        "derived": {
+            "242560577d06dc1e27959758b78a003b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B21B-163B-03CF-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "f8b94824d82ff4351518a078b7fe7783": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-B21B-163B-03CF-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "d1216cd88e10cf7881527a13c0ed68bb": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-4F26-DEE2-836A-0/mayuk.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 220441,
+        "type": "image",
+        "fname": "mayuk.png",
+        "derived": {
+            "2b7da789ebbf7a1124326ae1ef387b8f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-4F26-DEE2-836A-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "8fc3767430fd6a15f44eb5f4d0eec2fa": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-4F26-DEE2-836A-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "055836510118cb320d505e29172a539a": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-27AD-9465-8232-0/menbuo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 28199,
+        "type": "image",
+        "fname": "menbuo.png",
+        "derived": {
+            "2380030c20fc8688f61cc506776086e9": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-27AD-9465-8232-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "91f6e5ccd1c3b24e1efe6db6e9b86814": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-27AD-9465-8232-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "487d1baf79e88e1eb9c6d314ac450829": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-2EA6-C65B-5A56-0/tamdadu.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 44846,
+        "type": "image",
+        "fname": "tamdadu.png",
+        "derived": {
+            "dcdab17aaa7084d1d0cefff2e2ec685f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2EA6-C65B-5A56-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "edc8cb04cfa869d6e2def0d3a10b0806": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-2EA6-C65B-5A56-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "4adf30a3d902cc3bcabb7946ca59e349": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-8D33-D47D-B5CA-0/seebwiyo.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 19780,
+        "type": "image",
+        "fname": "seebwiyo.png",
+        "derived": {
+            "07ec125b943638ec357c6e6635e2537e": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8D33-D47D-B5CA-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "889b40be313ffc5113374630d11506f8": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-8D33-D47D-B5CA-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "bffd530fd16727714b8300fd0d879017": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-419E-4AFC-1746-0/akrep.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 40451,
+        "type": "image",
+        "fname": "akrep.png",
+        "derived": {
+            "eecfd044bc2765f3912d2e34c68a862f": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-419E-4AFC-1746-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "0ff0cb90fce70d61f426c07d89799c22": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-419E-4AFC-1746-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "a21ab20b3e99bb51c94d6a39f8629ed4": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-FA85-962F-D45E-0/tako.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 1212347,
+        "type": "image",
+        "fname": "tako.png",
+        "derived": {
+            "a29bba68da56653a6bb62bc8fd3e624b": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FA85-962F-D45E-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "939811bd9a7b1f68eb4ba73baabdf439": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-FA85-962F-D45E-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "fd937c9da09ce2cba3c7d25da9dd7b94": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-E9FC-242B-DCA5-0/yungdaa.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 25223,
+        "type": "image",
+        "fname": "yungdaa.png",
+        "derived": {
+            "a022a8dd1475e93790759860acb2ba28": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E9FC-242B-DCA5-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d6fa1cb9a9fa0b4710d8f3e86b43c0bc": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-E9FC-242B-DCA5-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "f48dc3a638c1b44f7150e16ea8d8a07c": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-0EFC-6E2E-D79B-0/o.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 477209,
+        "type": "image",
+        "fname": "o.png",
+        "derived": {
+            "9aa861f899294069466349154cc5b420": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0EFC-6E2E-D79B-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "faa2ad60810f5abf715a18160e18e7d8": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-0EFC-6E2E-D79B-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "69e77e18438f253cfa765e21c3170c2b": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-7CDD-7531-22E3-0/to.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 57696,
+        "type": "image",
+        "fname": "to.png",
+        "derived": {
+            "df69a3aa1635238d9611d080f2cee174": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7CDD-7531-22E3-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "34be28220e375bf643d0440911b5e022": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-7CDD-7531-22E3-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "e730abe5f531b443c939e1ecdcdb6451": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-300B-F323-36F1-0/MetadataDictionaryPrince.pdf",
+        "mediaType": "application/pdf",
+        "sid": "daakaka",
+        "size": 87820,
+        "type": "docs",
+        "fname": "MetadataDictionaryPrince.pdf",
+        "derived": {}
+    },
+    "682c52101385019dd9592a5991de8e57": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-730F-4F43-2CC9-0/Vowels.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 12880,
+        "type": "docs",
+        "fname": "Vowels.png",
+        "derived": {
+            "abcaf9a7612119633ac286fa641cf553": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-730F-4F43-2CC9-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "d51d1b86f11a83bf5993c84dec78ef77": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-730F-4F43-2CC9-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "e5225f9cb6a132c001fd2464b7404800": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-9CCD-6094-EC44-0/TaxonomiesAua.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 15036,
+        "type": "docs",
+        "fname": "TaxonomiesAua.png",
+        "derived": {
+            "ab64934ce52cc716a06963ebaad277ce": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9CCD-6094-EC44-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "71b14e74e873a71b53fea3f37c0eec6a": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-9CCD-6094-EC44-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    },
+    "01b24d1c73ffbe027f0862f36ce35250": {
+        "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+        "pathInZip": "media/EAEA0-AD28-25DB-54CD-0/TaxonomiesLee.png",
+        "mediaType": "image/png",
+        "sid": "daakaka",
+        "size": 50939,
+        "type": "docs",
+        "fname": "TaxonomiesLee.png",
+        "derived": {
+            "434938c41730077fc8679f51f610c066": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AD28-25DB-54CD-0/thumbnail.jpg",
+                "mediaType": "image/jpeg",
+                "type": "thumbnail",
+                "fname": "thumbnail.jpg"
+            },
+            "f31340aca73e55a7b03e89634a4112c2": {
+                "downloadUrl": "https://zenodo.org/records/24821131/files/daakaka-media.zip",
+                "pathInZip": "media/EAEA0-AD28-25DB-54CD-0/web.jpg",
+                "mediaType": "image/jpeg",
+                "type": "web",
+                "fname": "web.jpg"
+            }
+        }
+    }
+}

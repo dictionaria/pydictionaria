@@ -1,38 +1,39 @@
-import copy
 import re
+import copy
+import pathlib
 import unicodedata
 from collections import defaultdict
+from collections.abc import Callable, Iterable
 
 from clldutils.misc import slug
 from clldutils.path import md5, Path
 from clldutils.sfm import Entry as BaseEntry
 from clldutils.sfm import FIELD_SPLITTER_PATTERN, SFM
 from clldutils.text import split_text
-from transliterate import translit
 from unidecode import unidecode_expect_ascii
 
 from pydictionaria.example import Example, concat_multilines
 from pydictionaria.util import split_ids
 
 
-def split(s):
+def split(s: str) -> list[str]:
     return split_text(s, separators=FIELD_SPLITTER_PATTERN, strip=True)
 
 
-def join(ls):
+def join(ls: Iterable[str]) -> str:
     return ' ; '.join(ls)
 
 
-def fsname(n):
+def fsname(n: str) -> str:
     return unicodedata.normalize('NFC', n)
 
 
 class Entry(BaseEntry):
     @property
     def id(self):
-        return '{} {}'.format(self.get('lx') or '', self.get('hm') or '').strip()
+        return f"{self.get('lx') or ''} {self.get('hm') or ''}".strip()
 
-    def upsert(self, marker, content, index=-1):
+    def upsert(self, marker: str, content: str, index: int = -1):
         for i, (k, _) in enumerate(self):  # noqa: B007
             if k == marker:
                 break
@@ -45,12 +46,12 @@ class Entry(BaseEntry):
 
 
 class Database(SFM):
-    def __init__(self, fname, **kw):
+    def __init__(self, fname: str | pathlib.Path, **kw):
         SFM.__init__(self)
         kw.setdefault('entry_sep', '\\lx ')
         self.read(fname, entry_impl=Entry, **kw)
 
-    def visit(self, visitor):
+    def visit(self, visitor: Callable[[Entry], Entry | bool | None]):
         remove = []
         for i, entry in enumerate(self):
             res = visitor(entry)
@@ -126,18 +127,12 @@ class Files:
             'sfx': ['image', 'audio'],
         }
 
-        for checksum, spec in media_catalog.items():
-            # Register files already uploaded to CDStar:
-            if spec['sid'] in media_sids:
-                fname = Path(spec['fname'])
-                self.files[spec['type']][fsname(spec['fname'])] = checksum
-                self.files[spec['type']][fsname(fname.stem)] = checksum
-                self.files[spec['type']][fsname(fname.stem) + fname.suffix.upper()] = checksum
-                self.files[spec['type']][fsname(fname.stem) + fname.suffix.lower()] = checksum
-                # and just in case, add transliterated variants of file names:
-                nname = translit(spec['fname'], 'ru', reversed=True)
-                if nname not in self.files[spec['type']]:
-                    self.files[spec['type']][nname] = checksum
+        if media_catalog:
+            for spec in media_catalog:
+                # Register files already uploaded to CDStar:
+                if spec.sid in media_sids:
+                    for variant in spec.fname_variants:
+                        self.files[spec.type].setdefault(variant, spec.id)
 
     def __call__(self, entry):
         """

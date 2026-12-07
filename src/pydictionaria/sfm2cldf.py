@@ -4,10 +4,11 @@ import os.path
 import re
 import sys
 from collections import ChainMap, defaultdict
+from collections.abc import Callable
 from functools import partial
 from itertools import chain
+import dataclasses
 
-import rfc3986
 from clldutils import sfm
 
 from pydictionaria import flextext
@@ -22,6 +23,7 @@ from pydictionaria.sfm_lib import (
 )
 from pydictionaria.util import split_ids
 
+ValueType = str | list[str]
 DEFAULT_ENTRY_SEP = r'\lx '
 DEFAULT_ENTRY_ID = 'lx'
 DEFAULT_SENSE_SEP = 'sn'
@@ -94,6 +96,34 @@ PROPERTY_URLS = {
     'Description': 'http://cldf.clld.org/v1.0/terms.rdf#description',
     'Comment': 'http://cldf.clld.org/v1.0/terms.rdf#comment',
     'Concepticon_ID': 'http://cldf.clld.org/v1.0/terms.rdf#concepticonReference'}
+
+
+@dataclasses.dataclass
+class Tables:
+    entries: list[dict] = dataclasses.field(metadata={'component': 'EntryTable'})
+    senses: list[dict] = dataclasses.field(metadata={'component': 'SenseTable'})
+    examples: list[dict] = dataclasses.field(metadata={'component': 'ExampleTable'})
+    media: list[dict] = dataclasses.field(metadata={'component': 'MediaTable'})
+
+    @classmethod
+    def component_dict(cls):
+        return {f.name: f.metadata['component'] for f in dataclasses.fields(cls)}
+
+    def ensure_required_columns(self, cldf, cldf_log):
+        for attr, comp in self.component_dict().items():
+            setattr(self, attr, ensure_required_columns(cldf, comp, getattr(self, attr), cldf_log))
+
+    def remove_senseless_entries(self, cldf_log):
+        self.entries = remove_senseless_entries(self.senses, self.entries, cldf_log)
+
+    def apply(self, func: Callable[[ValueType], ValueType]):
+        """Apply a function to all values of all dicts in any table."""
+        for attr in self.component_dict():
+            setattr(self, attr, [{k: func(v) for k, v in e.items()} for e in getattr(self, attr)])
+
+    def write(self, writer):
+        for attr, comp in self.component_dict().items():
+            writer.objects[comp] = getattr(self, attr)
 
 
 def load_examples(examples_path):
@@ -626,7 +656,7 @@ class MediaExtractor:
                 fileid = value
 
                 if value in self.cdstar_items:
-                    filename = self.cdstar_items[value]['fname']
+                    filename = self.cdstar_items[value].fname
                 elif value in self.id_index:
                     fileid = self.id_index[value]
                 else:
@@ -888,7 +918,7 @@ def _amend_columns(cldf, table_name, entry_cols, crossrefs):
             cldf.add_foreign_key(table_name, colname, 'SenseTable', 'ID')
 
 
-def make_cldf_schema(cldf, properties, entries, senses, examples, media):
+def make_cldf_schema(cldf, properties, tables: Tables):
     """Add Dictionaria's tables and columns to a CLDF dataset.
 
     :arg cldf: CLDF dataset
@@ -906,6 +936,10 @@ def make_cldf_schema(cldf, properties, entries, senses, examples, media):
         cldf.add_component(
             'MediaTable',
             'http://cldf.clld.org/v1.0/terms.rdf#languageReference',
+            {
+                'name': 'Main_Entry',
+                'propertyUrl': 'http://cldf.clld.org/v1.0/terms.rdf#mediaReference',
+            },
             {'name': 'size', 'datatype': 'integer'})
     if not cldf.get('LanguageTable'):
         cldf.add_component('LanguageTable')
@@ -915,22 +949,22 @@ def make_cldf_schema(cldf, properties, entries, senses, examples, media):
     _amend_columns(
         cldf,
         'EntryTable',
-        sorted({col for row in entries for col, val in row.items() if val}),
+        sorted({col for row in tables.entries for col, val in row.items() if val}),
         {c for m, c in properties['entry_map'].items() if m in crossref_markers})
     _amend_columns(
         cldf,
         'SenseTable',
-        sorted({col for row in senses for col, val in row.items() if val}),
+        sorted({col for row in tables.senses for col, val in row.items() if val}),
         {c for m, c in properties['sense_map'].items() if m in crossref_markers})
     _amend_columns(
         cldf,
         'ExampleTable',
-        sorted({col for row in examples for col, val in row.items() if val}),
+        sorted({col for row in tables.examples for col, val in row.items() if val}),
         {c for m, c in properties['example_map'].items() if m in crossref_markers})
     _amend_columns(
         cldf,
         'MediaTable',
-        sorted({col for row in media for col, val in row.items() if val}),
+        sorted({col for row in tables.media for col, val in row.items() if val}),
         ())
 
 
@@ -962,6 +996,8 @@ def _add_labels_to_table(table, mapping, labels):
     for col in table.tableSchema.columns:
         if str(col) in label_map:
             col.titles = label_map[str(col)]
+        elif str(col) in labels:
+            col.titles = labels[str(col)]
 
 
 def attach_column_titles(cldf, properties):
@@ -1010,10 +1046,7 @@ def ensure_required_columns(cldf, table_name, rows, log):
 
 
 def _remove_senseless_entries(sense_rows, entry_rows, log):
-    referenced_entries = {
-        row['Entry_ID']
-        for row in sense_rows
-        if 'Entry_ID' in row}
+    referenced_entries = {row['Entry_ID'] for row in sense_rows if 'Entry_ID' in row}
     for entry in entry_rows:
         if entry.get('ID', '').strip() in referenced_entries:
             yield entry
@@ -1081,25 +1114,6 @@ def extract_concepticon_id(sense_row):
         return sense_row
 
 
-def add_media_metadata(media_catalog, media_row):
-    """Add metadata to media file.
-
-    :arg media_catalog: CDstar catalog.
-    :arg media_row: Media item.
-    """
-    if media_row.get('ID') in media_catalog:
-        metadata = {
-            'Download_URL': rfc3986.uri.URIReference.from_string(
-                'https://cdstar.eva.mpg.de/bitstreams/{0[objid]}/{0[original]}'.format(
-                    media_catalog[media_row['ID']])),
-            'Media_Type': media_catalog[media_row['ID']]['mimetype'],
-            'size': media_catalog[media_row['ID']]['size'],
-        }
-        return ChainMap(media_row, metadata)
-    else:
-        return media_row
-
-
 class LogOnlyBaseNames(logging.LoggerAdapter):
 
     def process(self, msg, kwargs):
@@ -1144,7 +1158,7 @@ def process_dataset(
     sfm, examples, media_catalog,
     glosses_path, examples_log_path, glosses_log_path,
     cldf_log,
-):
+) -> Tables:
     """Turn an SFM database into CLDF data.
 
     :arg sid: submission id
@@ -1287,9 +1301,7 @@ def process_dataset(
         media_sids = [media_sids]
 
     media_id_index = {
-        entry['fname']: checksum
-        for checksum, entry in media_catalog.items()
-        if entry['sid'] in media_sids}
+        entry.fname: entry.id for entry in media_catalog or [] if entry.sid in media_sids}
     for fname in list(media_id_index.keys()):
         media_id_index[fname.split('.')[0]] = media_id_index[fname]
     media_extr = MediaExtractor(
@@ -1366,11 +1378,10 @@ def process_dataset(
         for filename, fileid in sorted(media_extr.files)]
 
     sense_rows = list(map(extract_concepticon_id, sense_rows))
-    media_rows = [add_media_metadata(media_catalog, row) for row in media_rows]
 
     if glosses:
         example_rows = [
             merge_gloss_into_example(glosses, row)
             for row in example_rows]
 
-    return entry_rows, sense_rows, example_rows, media_rows
+    return Tables(entry_rows, sense_rows, example_rows, media_rows)

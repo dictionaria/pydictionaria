@@ -1,3 +1,10 @@
+from collections.abc import Container, Callable
+
+from .sfm_lib import Entry
+
+__all__ = ['marker_fallback_entry', 'marker_fallback_sense', 'merge_caption', 'merge_markers']
+
+
 def _split_senses(entry):
     senses = []
     next_sense = entry.__class__()
@@ -12,7 +19,7 @@ def _split_senses(entry):
     return senses
 
 
-def marker_fallback_entry(entry, target, source):
+def marker_fallback_entry(entry: Entry, target: str, source: str) -> Entry:
     """When entry marker `target` is empty or missing, try and fall back to `source`."""
     has_target = bool(entry.get(target))
     if has_target:
@@ -29,29 +36,28 @@ def marker_fallback_entry(entry, target, source):
     return new
 
 
-def marker_fallback_sense(entry, target, source):
+def marker_fallback_sense(entry: Entry, target: str, source: str) -> Entry:
     """When sense marker `target` is empty or missing, try and fall back to `source`."""
-    new_senses = [
-        marker_fallback_entry(s, target, source)
-        for s in _split_senses(entry)]
-    return entry.__class__(
-        pair
-        for sense in new_senses
-        for pair in sense)
+    new_senses = [marker_fallback_entry(s, target, source) for s in _split_senses(entry)]
+    return entry.__class__(pair for sense in new_senses for pair in sense)
 
 
 def merge_caption(marker_dict):
     """Treat first value as a caption to the rest."""
     values = list(marker_dict.values())
     if not values:
-        return ''
-    elif len(values) == 1:
+        return ''  # pragma: no cover
+    if len(values) == 1:
         return values[0]
-    else:
-        return '{}: {}'.format(values[0], ' '.join(values[1:]))
+    return f"{values[0]}: {' '.join(values[1:])}"
 
 
-def merge_markers(entry, old_markers, new_marker, format_fn=merge_caption):
+def merge_markers(
+        entry: Entry,
+        old_markers: Container[str],
+        new_marker: str,
+        format_fn: Callable[[dict[str, str]], str] = merge_caption,
+) -> Entry:
     """Merge a number of adjacent SFM markers into one.
 
     The values for all `old_markers` are combined and assiged to `new_marker`.

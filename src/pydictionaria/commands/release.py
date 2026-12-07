@@ -1,8 +1,11 @@
 """
 Create CLDF release version of a submission in its own repository
 """
+import re
+import mimetypes
 
 from bs4 import BeautifulSoup
+from cldfbench.dataset import Dataset
 from cldfbench.cli_util import with_dataset, add_dataset_spec
 from clldutils import jsonlib
 
@@ -94,27 +97,26 @@ def igt_to_table(soup, div):
     div.replace_with(table)
 
 
-# FIXME(johannes): Put this somewhere, where the benches can find it, too?
-def format_authors(authors):
-    res, in_with = [], False
-    for i, a in enumerate(authors):
-        name = a['name'] if isinstance(a, dict) else a
-        primary = a.get('primary', True) if isinstance(a, dict) else True
-        assert (in_with and not primary) or (not in_with)
-        if i > 0:
-            sep = 'and'
-            if (not primary) and (not in_with):
-                in_with = True
-                sep = 'with'
-            res.append(sep)
-        res.append(name)
-    return ' '.join(res)
+class MediaRefToUrl:
+    pattern = re.compile('MediaTable#cldf:(?P<id>[0-9a-fA-F]{32})')
+
+    def __init__(self, dataset: Dataset):
+        self.dataset = dataset
+
+    def __call__(self, match):
+        media = self.dataset.media_catalog[match.group('id')]
+        fname = f'{media.id}{mimetypes.guess_extension(media.mediaType)}'
+        return f"https://s3.nexus.mpcdf.mpg.de/eva-dlce-dictionaria-{self.dataset.id}/{fname}"
+
+    def replace(self, text):
+        return re.sub(self.pattern, self, text)
 
 
-def release(dataset, _args):
+def release(dataset: Dataset, _args):
     intro = BeautifulSoup(
         (dataset.raw_dir / 'intro.md').read_text(encoding='utf-8'),
         'html.parser')
+
     for div in intro.find_all('div', class_='sentence-wrapper'):
         igt_to_table(intro, div)
 
@@ -138,9 +140,9 @@ def release(dataset, _args):
     readme_kwargs = {
         'id': id_,
         'url': url,
-        'intro': str(intro),
+        'intro': MediaRefToUrl(dataset).replace(str(intro)),
         'title': title,
-        'authors': format_authors(md['authors']),
+        'authors': dataset.md.format_authors(),
     }
     (dataset.dir / 'README.md').write_text(
         README_TEMPLATE.format(**readme_kwargs), encoding='utf-8')

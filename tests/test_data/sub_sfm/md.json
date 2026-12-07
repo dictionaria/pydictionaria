@@ -3,6 +3,11 @@
         {
             "name": "First Author",
             "affiliation": "affil"
+        },
+        "Second Author",
+        {
+            "name": "With Author",
+            "primary": false
         }
     ],
     "language": {
